@@ -1,0 +1,44 @@
+/* Estilos do Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    background: var(--bg-primary);
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+  }
+  
+  .logo {
+    font-size: 2rem;
+    font-weight: 700;
+  }
+  
+  .logoW { color: var(--primary-color); }
+  .logoS { color: var(--text-primary); }
+  
+  /* Estilos das seções */
+  .hero, .about, .services {
+    min-height: 100vh;
+    padding: 10rem 5% 2rem;
+    display: flex;
+    align-items: center;
+  }
+  
+  .heroContent {
+    max-width: 50%;
+  }
+  
+  .changeText {
+    display: flex;
+    gap: 1rem;
+  }
+  
+  .socialMedia {
+    display: flex;
+    gap: 1rem;
+    margin: 2rem 0;
+  }
+  
+  /* Adicione todos os estilos necessários mantendo sua estrutura */

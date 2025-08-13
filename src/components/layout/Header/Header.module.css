@@ -1,0 +1,147 @@
+/* Estilo moderno do header */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1.5rem 5%;
+    background: rgba(121, 101, 101, 0.1); /* Fundo transparente */
+    backdrop-filter: blur(10px); /* Efeito de desfoque moderno */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    transition: all 0.4s ease;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header.scrolled {
+    background: rgba(0, 0, 0, 0.9); /* Fundo mais sólido ao rolar */
+    padding: 1rem 5%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo moderno */
+.logo {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    display: flex;
+    letter-spacing: 1px;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover {
+    transform: scale(1.05);
+}
+
+.logoW { 
+    color: #00f0ff; /* Azul ciano mais vibrante */
+    text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+}
+
+.logoS { 
+    color: #ff00e4; /* Rosa neon moderno */
+    text-shadow: 0 0 10px rgba(255, 0, 228, 0.5);
+}
+
+/* Menu moderno */
+.navbar {
+    display: flex;
+    gap: 3rem;
+}
+
+.navbar a {
+    color: #fff;
+    font-size: 1.1rem;
+    font-weight: 500;
+    text-decoration: none;
+    padding: 0.5rem 0;
+    position: relative;
+    transition: all 0.3s ease;
+    letter-spacing: 0.5px;
+}
+
+.navbar a::before {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(90deg, #00f0ff, #ff00e4);
+    transition: width 0.4s ease;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    color: #fff;
+}
+
+.navbar a:hover::before,
+.navbar a.active::before {
+    width: 100%;
+}
+
+/* Ícone mobile moderno */
+.menuIcon {
+    font-size: 2.2rem;
+    color: #fff;
+    cursor: pointer;
+    display: none;
+    transition: all 0.3s ease;
+    z-index: 1001;
+}
+
+.menuIcon:hover {
+    color: #00f0ff;
+    transform: scale(1.1);
+}
+
+/* Responsivo */
+@media (max-width: 992px) {
+    .navbar {
+        gap: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .menuIcon {
+        display: block;
+    }
+    
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: -100%;
+        width: 80%;
+        height: 100vh;
+        background: rgba(12, 12, 12, 0.95);
+        backdrop-filter: blur(15px);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3rem;
+        transition: all 0.5s ease;
+        z-index: 1000;
+    }
+    
+    .navbar.show {
+        left: 0;
+    }
+    
+    .navbar a {
+        font-size: 1.3rem;
+    }
+    
+    .navbar a::before {
+        display: none;
+    }
+    
+    .navbar a:hover,
+    .navbar a.active {
+        color: #00f0ff;
+        transform: translateX(10px);
+    }
+}

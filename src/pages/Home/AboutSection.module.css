@@ -1,0 +1,151 @@
+/* Estilo base */
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    padding: 5rem 10%;
+    background: #0f0f1a;
+    color: #fff;
+  }
+  
+  /* Container de tecnologias */
+  .techContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .techTitle {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+  }
+  
+  .techTitle span {
+    background: linear-gradient(90deg, #00f0ff, #ff00e4);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .techGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+  
+  .techCard {
+    position: relative;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .techIcon {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+    transition: all 0.3s ease;
+    color: #00f0ff;
+  }
+  
+  .techIcon.hovered {
+    transform: translateY(-10px) scale(1.1);
+    background: rgba(0, 240, 255, 0.1);
+    box-shadow: 0 10px 20px rgba(0, 240, 255, 0.2);
+    color: #fff;
+  }
+  
+  .techTooltip {
+    position: absolute;
+    bottom: -30px;
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    white-space: nowrap;
+  }
+  
+  /* Container de biografia */
+  .bioContainer {
+    display: flex;
+    align-items: center;
+  }
+  
+  .bioContent {
+    max-width: 600px;
+  }
+  
+  .bioTitle {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+  }
+  
+  .bioTitle span {
+    background: linear-gradient(90deg, #00f0ff, #ff00e4);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .bioText {
+    margin-bottom: 2rem;
+    line-height: 1.8;
+    text-align: justify;
+  }
+  
+  .bioText p {
+    margin-bottom: 1rem;
+  }
+  
+  .bioHighlights {
+    display: flex;
+    gap: 2rem;
+    margin-top: 2rem;
+  }
+  
+  .highlightItem {
+    text-align: center;
+  }
+  
+  .highlightNumber {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    background: linear-gradient(90deg, #00f0ff, #ff00e4);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  
+  .highlightText {
+    font-size: 0.9rem;
+    color: #aaa;
+  }
+  
+  /* Responsivo */
+  @media (max-width: 1024px) {
+    .about {
+      grid-template-columns: 1fr;
+      gap: 4rem;
+    }
+    
+    .techGrid {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .techGrid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .bioHighlights {
+      flex-direction: column;
+      gap: 1rem;
+    }
+  }

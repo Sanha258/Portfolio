@@ -1,0 +1,36 @@
+.button {
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+.primary {
+  background: linear-gradient(90deg, #00f0ff, #ff00e4);
+  color: #fff;
+  border: none;
+}
+
+.secondary {
+  background: #333;
+  color: #fff;
+  border: none;
+}
+
+.outline {
+  background: transparent;
+  color: #00f0ff;
+  border: 2px solid #00f0ff;
+}
+
+.outline:hover {
+  background: rgba(0, 240, 255, 0.1);
+}
+
+/* Adicione estilos de hover para todas as variantes */
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
